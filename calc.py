@@ -1,5 +1,6 @@
 def add(a, b):
-    return a + b
+    print("Addition function modified by Priyanshu")
+    return a + b + 10
 
 def subtract(a, b):
     return a - b
